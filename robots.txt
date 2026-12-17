@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://react-digital-safety-notebook.netlify.app/sitemap.xml
